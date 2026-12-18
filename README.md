@@ -13,7 +13,7 @@
 - 本项目采用 **MIT License** 开源，详见 [LICENSE](LICENSE)。
 - 隐私政策见 [PRIVACY.md](PRIVACY.md)。
 - 本项目不收集用户数据；作品、参考书和 AI 密钥仅保存在本机，AI 内容只发送给用户自行配置的平台。
-- 当前 Windows 构建尚未进行代码签名，计划申请 SignPath Foundation 的免费开源代码签名。
+- 当前 Windows 构建尚未进行代码签名，正在准备申请 SignPath Foundation 的免费开源代码签名。
 
 ## Code signing policy
 
@@ -349,4 +349,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\build-installer.
 - 本软件是独立桌面应用，不依赖 DeepSeek Harness（DSH）。
 - 调用 AI 会消耗所选平台的 API 额度。文风学习只看前 10 章、单次调用；记忆库更新、审稿、短剧剧本会增加调用次数，建议在开始前了解平台计费方式。
 - AI 生成内容（包括审稿、记忆库和剧本）都可能出错或遗漏；请以原文和你的判断为准。
-- 当前构建尚未进行代码签名，Windows 可能显示“未知发布者”；项目开源后计划通过 SignPath Foundation 的免费开源签名流程进行签名。
+- 当前构建尚未进行代码签名，Windows 可能显示“未知发布者”；项目已开源，计划通过 SignPath Foundation 的免费开源签名流程进行签名。
