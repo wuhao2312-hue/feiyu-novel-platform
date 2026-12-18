@@ -1,0 +1,31 @@
+{
+  "name": "mojian-novel-studio",
+  "productName": "肥鱼小说平台",
+  "version": "1.6.3",
+  "description": "本地桌面 AI 小说创作与短剧剧本平台：支持多家 AI 平台，先大纲确认、一章一审批；支持长篇上下文检索、结构化记忆与人物口吻/伏笔提醒、章节页内 AI 共创与多方案、审稿与全书体检、写作语气学习、短剧分镜/视频提示词、Token 用量统计、EPUB/PDF 与整作品备份导入。",
+  "main": "src/main.js",
+  "license": "MIT",
+  "author": "肥鱼小说平台",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuhao2312-hue/feiyu-novel-platform.git"
+  },
+  "homepage": "https://github.com/wuhao2312-hue/feiyu-novel-platform#readme",
+  "bugs": {
+    "url": "https://github.com/wuhao2312-hue/feiyu-novel-platform/issues"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/",
+    "smoke": "node scripts/smoke.cjs",
+    "shots": "node scripts/ui-shot.cjs"
+  },
+  "dependencies": {
+    "docx": "^9.17.0",
+    "jszip": "^3.10.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.1"
+  }
+}

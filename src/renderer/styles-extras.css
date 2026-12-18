@@ -1,0 +1,76 @@
+/* ===== 章节创作页：左侧章节列表下方的紧凑 AI 共创 ===== */
+.chat-compact { padding: 12px 12px 14px; }
+.chat-compact .card-head { margin-bottom: 8px; align-items: flex-start; gap: 8px; }
+.chat-compact .card-head h3 { margin: 0; font-size: 15px; }
+.chat-compact .card-head p { margin: 4px 0 0; font-size: 11px; line-height: 1.6; }
+.chat-compact .card-head .card-actions .btn { padding: 3px 7px; font-size: 10.5px; }
+.chat-compact .chat-quick { gap: 6px; margin: 2px 0 10px; }
+.chat-compact .chat-quick .chip { padding: 4px 8px; font-size: 10.5px; }
+.chat-compact .chat-messages { max-height: clamp(180px, 30vh, 300px); gap: 8px; padding: 2px 2px 6px; }
+.chat-compact .chat-messages:has(.chat-empty-compact) { max-height: 104px; }
+.chat-compact .chat-msg { max-width: 100%; padding: 8px 10px; border-radius: 10px; }
+.chat-compact .chat-role { font-size: 10px; margin-bottom: 3px; }
+.chat-compact .chat-content { font-size: 12px; line-height: 1.7; }
+.chat-compact .chat-actions { gap: 4px; margin-top: 6px; }
+.chat-compact .chat-actions .btn { padding: 4px 7px; font-size: 10.5px; }
+.chat-compact .chat-input-row { grid-template-columns: 1fr; gap: 8px; margin-top: 6px; }
+.chat-compact .chat-input { min-height: 64px; padding: 8px 10px; font-size: 12px; }
+.chat-compact .chat-input-row .btn { justify-content: center; }
+.chat-compact > .action-hint { display: none; }
+.chat-empty-compact { padding: 12px 6px; }
+.chat-empty-compact .big { font-size: 13px; }
+.chat-empty-compact p { font-size: 11.5px; line-height: 1.7; margin: 6px 0 0; }
+
+/* ===== v1.5：聊天上下文、灵感笔记、记忆卡编辑、用量持久化 ===== */
+.chat-context-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 9px; margin: 0 0 8px; font-size: 11px; color: var(--muted); }
+.chat-setting { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.chat-setting input { margin: 0; width: 13px; height: 13px; }
+.chat-setting select { padding: 2px 4px; border: 1px solid var(--border-soft); border-radius: 6px; background: var(--panel-2); color: var(--text-2); font-size: 10.5px; }
+.chat-focus-label { margin-left: auto; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 10.5px; }
+.chat-compact .chat-context-row { gap: 4px 7px; margin-bottom: 6px; }
+.chat-compact .chat-focus-label { display: none; }
+.chat-msg.streaming .chat-content { color: var(--muted); }
+.chat-msg .spinner { width: 12px; height: 12px; margin-right: 5px; vertical-align: -2px; }
+.note-preview { margin-top: 5px; color: var(--muted); font-size: 11.5px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 4.8em; overflow: hidden; }
+.notes-modal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+.notes-list { display: flex; flex-direction: column; gap: 8px; max-height: 52vh; overflow-y: auto; margin-bottom: 10px; }
+.note-item { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 10px 12px; border: 1px solid var(--border-soft); border-radius: 10px; background: var(--panel-2); }
+.note-item-main { min-width: 0; }
+.note-item-main b { font-size: 13px; }
+.note-item-actions { display: flex; gap: 5px; flex: none; }
+.note-content-editor { min-height: 220px; resize: vertical; }
+.memory-card-body { flex: 1; min-width: 0; }
+.memory-card-body > b { display: block; margin-bottom: 4px; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.memory-card-body > .muted { display: block; font-size: 11.5px; line-height: 1.7; }
+.memory-card-time { display: block; margin-top: 5px; color: var(--faint); font-size: 10.5px; }
+.memory-card-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex: none; }
+.memory-card-actions .btn { padding: 3px 7px; font-size: 10.5px; }
+.usage-sections { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+.usage-group { border: 1px solid var(--border-soft); border-radius: 10px; padding: 8px 12px; background: var(--panel-2); }
+.usage-group > summary { cursor: pointer; font-weight: 600; font-size: 12.5px; color: var(--text-2); margin-bottom: 6px; }
+.usage-group .usage-table { margin-bottom: 6px; }
+.timeline-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-bottom: 8px; }
+.timeline-grid h3 { margin: 0 0 8px; font-size: 14px; }
+.timeline-list { display: flex; flex-direction: column; gap: 7px; max-height: 48vh; overflow-y: auto; padding-right: 3px; }
+.timeline-item { padding: 9px 10px; border: 1px solid var(--border-soft); border-radius: 9px; background: var(--panel-2); }
+.timeline-item b { font-size: 12.5px; }
+.timeline-item .pill { margin-left: 6px; font-size: 10px; }
+.timeline-summary { margin-top: 4px; color: var(--muted); font-size: 11.5px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.script-shot-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.script-shot-actions { display: flex; gap: 4px; flex: none; }
+.script-shot-actions .btn { padding: 2px 6px; font-size: 10px; }
+.field-grid { display: grid; grid-template-columns: 90px minmax(0, 1fr) 100px; gap: 8px; }
+.shot-edit-form .field textarea { min-height: 0; }
+.field-grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.style-compare-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.style-compare-grid h3 { margin: 0 0 8px; font-size: 13.5px; }
+.style-compare-result { padding: 12px 14px; border: 1px solid var(--border-soft); border-radius: 10px; background: var(--panel-2); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.9; max-height: 56vh; overflow-y: auto; }
+.packaging-title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.packaging-title-row h3 { margin: 0 0 6px; font-size: 19px; }
+.packaging-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 9px 0 4px; }
+.packaging-block h4 { margin: 14px 0 6px; font-size: 12.5px; color: var(--text-2); }
+.packaging-text { margin: 0; color: var(--text-2); font-size: 12.5px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
+.packaging-points { margin: 0; padding-left: 18px; color: var(--text-2); font-size: 12px; line-height: 1.8; }
+.packaging-list { display: flex; flex-direction: column; gap: 5px; }
+.packaging-item { display: flex; gap: 8px; align-items: baseline; padding: 6px 8px; border: 1px solid var(--border-soft); border-radius: 7px; background: var(--panel-2); font-size: 12px; }
+.packaging-item b { flex: none; }

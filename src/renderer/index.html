@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'self' data:;" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>肥鱼小说平台</title>
+  <link rel="stylesheet" href="styles-base.css" />
+  <link rel="stylesheet" href="styles-components.css" />
+  <link rel="stylesheet" href="styles-chapters.css" />
+  <link rel="stylesheet" href="styles-panels.css" />
+  <link rel="stylesheet" href="styles-features.css" />
+  <link rel="stylesheet" href="styles-extras.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <img src="../../assets/icon.png" alt="" />
+        </div>
+        <div>
+          <div class="brand-name">肥鱼小说平台</div>
+          <div class="brand-sub">AI 创作 · 文风学习 · 短剧剧本</div>
+        </div>
+      </div>
+
+      <div class="nav-switch" role="tablist" aria-label="功能切换">
+        <button id="nav-write-btn" class="nav-btn active" type="button" role="tab">小说创作</button>
+        <button id="nav-library-btn" class="nav-btn" type="button" role="tab">拆书学习</button>
+      </div>
+
+      <div id="sidebar-write" class="sidebar-section">
+        <button id="new-project-btn" class="btn primary block" type="button">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          新建作品
+        </button>
+        <div class="sidebar-link-row">
+          <button id="import-novel-btn" class="btn small ghost" type="button">导入已有小说继续写</button>
+          <button id="import-backup-btn" class="btn small ghost" type="button">导入作品备份</button>
+        </div>
+        <div class="sidebar-label">我的作品</div>
+        <div id="project-list" class="project-list"></div>
+      </div>
+
+      <div id="sidebar-library" class="sidebar-section" hidden>
+        <button id="import-book-btn" class="btn primary block" type="button">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          导入参考小说
+        </button>
+        <div class="sidebar-label">参考书库</div>
+        <div id="book-list" class="project-list"></div>
+      </div>
+
+      <div class="sidebar-foot">
+        <div id="api-status" class="api-status"></div>
+        <div class="foot-actions">
+          <button id="settings-btn" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.6"/><path d="M19 13.2v-2.4l-2-.5a7 7 0 0 0-.7-1.7l1.1-1.8-1.7-1.7-1.8 1.1a7 7 0 0 0-1.7-.7L11.7 3h-2.4l-.5 2a7 7 0 0 0-1.7.7L5.3 4.6 3.6 6.3l1.1 1.8a7 7 0 0 0-.7 1.7l-2 .5v2.4l2 .5a7 7 0 0 0 .7 1.7l-1.1 1.8 1.7 1.7 1.8-1.1a7 7 0 0 0 1.7.7l.5 2h2.4l.5-2a7 7 0 0 0 1.7-.7l1.8 1.1 1.7-1.7-1.1-1.8a7 7 0 0 0 .7-1.7l2-.5Z" stroke="currentColor" stroke-width="1.2" opacity=".8"/></svg>
+            AI 平台设置
+          </button>
+          <button id="open-folder-btn" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2.2h7a2 2 0 0 1 2 2v7.8a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            作品目录
+          </button>
+          <button id="usage-btn" class="ghost-btn" type="button">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Token 用量
+          </button>
+        </div>
+        <div class="sidebar-note">本地保存 · 仅发送到你选择的 AI 平台</div>
+      </div>
+    </aside>
+    <main id="main" class="main">
+      <div class="loading-screen"><span class="spinner"></span>正在打开创作台…</div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="../lib/providers.js"></script>
+  <script src="../lib/novel.js"></script>
+  <script src="../lib/analysis.js"></script>
+  <script src="../lib/script.js"></script>
+  <script src="app-core.js"></script>
+  <script src="app-views.js"></script>
+  <script src="app-modals.js"></script>
+  <script src="app-projects-ai.js"></script>
+  <script src="app-actions.js"></script>
+  <script src="app-script-library.js"></script>
+  <script src="app-events.js"></script>
+</body>
+</html>

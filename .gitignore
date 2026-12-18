@@ -1,0 +1,16 @@
+node_modules/
+install.log
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+release/
+dist/
+out/
+*.exe
+*.msi
+*.pfx
+*.p12
+*.key
+*.pem
